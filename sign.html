@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+                background-image: linear-gradient( 90deg,pink,blue);
+            }
+        body{
+            margin: 0px;
+            padding: 0px;
+            
+            width: 100%;
+            height: 100vh;
+        }
+      .navbar{
+        
+    height: 10vh;
+    display:flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-image: linear-gradient(0deg,pink,rgb(91, 91, 206));
+    border: 5px solid black;
+    
+    align-items: center;
+}    
+         .navlinks{
+        text-decoration: none;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+ }
+ .navlinks a{
+    text-decoration: none;
+    color: red;
+    font-size: 20px;
+
+
+
+ }
+ .nav{
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+ }
+ .container{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+ }
+.form{
+    width: 100%;
+    font-size: 20px;
+    border: 1px solid black;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 12px;
+
+}
+
+
+    </style>
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <a href="index.html"><img src="https://www.pngarts.com/files/3/Hello-PNG-Download-Image.png" alt="" style="width: 100px;"></a>
+        <ul class="navlinks">
+           <li><a href="index.html">Home</a></li>
+           <li><a href="contact us.html">contact us</a></li>
+           <li><a href="about.html">About</a></li>
+           <li><a href="serviceS.html">Services</a></li>
+        </ul>
+
+        <div class="btn">
+            <button class="nav"><a href="sign.html">Sign in</a></button>
+            <button class="nav"><a href="login.html">Log in</a></button>
+            </div>
+            </nav>
+
+<!-- <nav class="navbar">
+    <a href="http://"></a>
+    <ul class="navlinks"></ul>
+    
+</nav>     -->
+<div class="container">
+    <div class="form">
+        <h1>Sign In Page</h1>
+          <form>
+            <br>
+            <label for="">Enter your first name</label>
+            <br>
+            <input type="text" id="fname">
+            <br>
+            <label for="">last name</label>
+            <br>
+            <input type="text" id="lname">
+            <br>
+            <label for="">Email</label>
+            <br>
+            <input type="text" name="@gmail" id="email">
+            <br>
+            <label for="">password</label>
+            <br>
+            <input type="text" name="name" id="pass">
+            <input type="password" name="name" id="pass">
+            <br>
+            <br>
+            <input type="submit" value="submit" id="submit">
+            <input type="checkbox" name="" id="">
+            <br>
+            <label for="">Date And Time</label>
+            <br>
+            <input type="text" name="" id="">
+
+        </form>
+    </div>
+</div>
+</body>
+</html>
